@@ -47,6 +47,7 @@
 |  |
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/SujoyBehera/leetcode-sols/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0125-valid-palindrome](https://github.com/SujoyBehera/leetcode-sols/tree/master/0125-valid-palindrome) |
 | [0189-rotate-array](https://github.com/SujoyBehera/leetcode-sols/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/SujoyBehera/leetcode-sols/tree/master/0202-happy-number) |
 | [0283-move-zeroes](https://github.com/SujoyBehera/leetcode-sols/tree/master/0283-move-zeroes) |
@@ -71,6 +72,7 @@
 ## String
 |  |
 | ------- |
+| [0125-valid-palindrome](https://github.com/SujoyBehera/leetcode-sols/tree/master/0125-valid-palindrome) |
 | [0171-excel-sheet-column-number](https://github.com/SujoyBehera/leetcode-sols/tree/master/0171-excel-sheet-column-number) |
 | [0412-fizz-buzz](https://github.com/SujoyBehera/leetcode-sols/tree/master/0412-fizz-buzz) |
 | [0742-to-lower-case](https://github.com/SujoyBehera/leetcode-sols/tree/master/0742-to-lower-case) |
